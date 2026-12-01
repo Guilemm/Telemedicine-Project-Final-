@@ -36,7 +36,7 @@ public class BITalino {
 
     /**
      * Searches available serial ports and returns those that look like BITalino.
-     * NOTE: Return type Vector<String> with POSIX port paths.
+     * NOTE: Return type {@code Vector<String>} with POSIX port paths.
      *
      * @return a vector of names of the tty serial connections like bitalino
      */
@@ -240,7 +240,7 @@ public class BITalino {
     }
     /**
      * Sets the low battery threshold of the BITalino device. The value is shifted two
-     * bits to the left (<< 2)so it fits in the command and then it is sent to the device.
+     * bits to the left ({@code << 2}) so it fits in the command and then it is sent to the device.
      *
      * @param value battery threshold, from 0 to 63
      * @throws BITalinoException (THRESHOLD_NOT_VALID) if the value is outside the range 0-63,

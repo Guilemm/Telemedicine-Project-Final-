@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"doctor"},{"l":"doctor.model"},{"l":"doctor.model.symptoms"},{"l":"doctor.network"}];updateSearchResults();

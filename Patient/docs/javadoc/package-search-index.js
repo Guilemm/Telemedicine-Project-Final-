@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ceu.biolab"},{"l":"patient"},{"l":"patient.bitalino"},{"l":"patient.model"},{"l":"patient.model.symptoms"},{"l":"patient.network"}];updateSearchResults();
